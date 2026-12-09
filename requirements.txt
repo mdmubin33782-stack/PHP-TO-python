@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+selenium
+pymysql
+psycopg2-binary
+python-dotenv
+flask
+pandas
+numpy
+cryptography
+boto3
+pyjwt
